@@ -1,0 +1,25 @@
+{
+  "api_keys": {
+    "openai": "YOUR_OPENAI_API_KEY",
+    "anthropic": "YOUR_ANTHROPIC_API_KEY",
+    "ollama_base_url": "http://localhost:11434"
+  },
+  "audio": {
+    "input_device": null,
+    "loopback_device": null,
+    "samplerate": 16000,
+    "channels": 1,
+    "chunk_seconds": 1.5
+  },
+  "stt": {
+    "backend": "openai_whisper_api",
+    "whisper_model": "whisper-1"
+  },
+  "llm": {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "system_prompt": "You are an interview co-pilot. Give concise, accurate talking points and suggested phrasing.",
+    "temperature": 0.2,
+    "max_tokens": 180
+  }
+}

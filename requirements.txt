@@ -1,0 +1,8 @@
+PyQt5
+sounddevice
+numpy
+openai
+litellm
+pynput
+openai-whisper
+pyinstaller
